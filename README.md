@@ -214,3 +214,16 @@ The full bundle includes Python, FFmpeg, Deno, and the speech model. To upgrade 
 - The Windows host was cross-compiled. Full v1.1 validation on Windows, actual GPU encoding, and live platform ingestion remain unverified. The build is not digitally signed by a publisher.
 
 **Limitations:** heuristic scores do not guarantee virality or plot significance; review detected clips and recognition manually. Process only owned, freely licensed, or otherwise authorized media. Link import does not bypass access restrictions; if HTTPS or link import fails, choose an authorized local copy. Posting videos to social platforms and advertising payouts are separate: ISKRA exports media rather than automatically publishing it.
+❤️ Поддержать автора / Support the developer
+
+Если вам нравится ИСКРА и вы хотите поддержать развитие проекта, буду благодарен за любую добровольную помощь. Ваша поддержка помогает улучшать приложение, добавлять новые возможности и выпускать обновления.
+
+If you enjoy ISKRA, consider supporting its development. Every donation helps improve the application and bring new features to life.
+
+💎 USDT (TRON / TRC-20)
+TAcPXHLMLKkMsKCAESzXZWsdWzUwhRaAwB
+
+₿ Bitcoin (BTC)
+bc1qhzgwpgh9k3zr8yzmwdqaqn7xaujh7wqnl86pfx
+
+Спасибо за поддержку! / Thank you for your support! ❤️
