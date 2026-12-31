@@ -2,6 +2,7 @@
   <img src="docs/images/mark.svg" width="74" height="74" alt="ISKRA logo">
   <h1>ИСКРА / ISKRA 1.1</h1>
   <p><b>Локальная студия коротких видео для Windows<br>Local short-form video studio for Windows</b></p>
+  <p><a href="https://github.com/d1za74/iskra/releases/tag/v1.1.0"><b>⬇️ Download ISKRA — Latest Version</b></a></p>
   <p><a href="#ru">Русский</a> · <a href="#en">English</a></p>
 </div>
 
